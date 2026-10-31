@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<rect width="200" height="200" rx="18" fill="#0d0a10"/>
+<line x1="100" y1="38" x2="100" y2="62" stroke="#8c96a5" stroke-width="5"/>
+<circle cx="100" cy="28" r="11" fill="#ff4646">
+<animate attributeName="fill" values="#ff4646;#ffaa28;#50ff8c;#5abfff;#ff4646" dur="2.8s" repeatCount="indefinite"/>
+</circle>
+<rect x="45" y="62" width="110" height="95" rx="14" fill="#2d3442" stroke="#78828f" stroke-width="3"/>
+<rect x="62" y="88" width="30" height="24" rx="5" fill="#14202a"/>
+<rect x="108" y="88" width="30" height="24" rx="5" fill="#14202a"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="-7 0;7 0;-7 0" dur="2.4s" repeatCount="indefinite"/>
+<rect x="72" y="95" width="11" height="10" fill="#5ae6ff"/>
+<rect x="118" y="95" width="11" height="10" fill="#5ae6ff"/>
+</g>
+<g fill="#5ae6ff">
+<rect x="72" y="134" width="7" height="12">
+<animate attributeName="height" values="5;14;5" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+<animate attributeName="y" values="143;134;143" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+</rect>
+<rect x="84" y="134" width="7" height="12">
+<animate attributeName="height" values="12;5;12" dur="0.9s" begin="0.15s" repeatCount="indefinite"/>
+<animate attributeName="y" values="136;145;136" dur="0.9s" begin="0.15s" repeatCount="indefinite"/>
+</rect>
+<rect x="96" y="134" width="7" height="12">
+<animate attributeName="height" values="5;14;5" dur="0.9s" begin="0.3s" repeatCount="indefinite"/>
+<animate attributeName="y" values="143;134;143" dur="0.9s" begin="0.3s" repeatCount="indefinite"/>
+</rect>
+<rect x="108" y="134" width="7" height="12">
+<animate attributeName="height" values="12;5;12" dur="0.9s" begin="0.45s" repeatCount="indefinite"/>
+<animate attributeName="y" values="136;145;136" dur="0.9s" begin="0.45s" repeatCount="indefinite"/>
+</rect>
+<rect x="120" y="134" width="7" height="12">
+<animate attributeName="height" values="5;14;5" dur="0.9s" begin="0.6s" repeatCount="indefinite"/>
+<animate attributeName="y" values="143;134;143" dur="0.9s" begin="0.6s" repeatCount="indefinite"/>
+</rect>
+</g>
+</svg>
