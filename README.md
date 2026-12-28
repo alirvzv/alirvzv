@@ -2,21 +2,45 @@
 
 <img src="./assets/flame.svg" width="130" alt="pixel flame" />
 
-# alirvzv
+# Alireza Bozorgi
 
-**I make stuff runs on hardware that shouldn't be able to.**
+**I make stuff run on hardware that shouldn't be able to.**
 
 </div>
 
-## // shole 🔥 شعله
+## ⚖️ Taraz — تراز
 
-An ML framework for **Salam** — a Persian programming language — built from zero. Not a port. Not a copy.
+A MATLAB alternative built for **Industrial Engineering** — free and open source under the MIT license.
 
-Real MNIST, vs the standard-library baseline:
+| | |
+|---|---|
+| Functions | **6,497** |
+| Core test suite | **1,864 tests, green** |
+| License | MIT |
 
-| workload | shole | baseline | speedup |
-|---|---|---|---|
-| MLP training | 5.04s | 16.01s | **3.17×** |
-| CNN training | 65.49s | 133.82s | **2.04×** |
+```bash
+pip install taraz-ie
+```
 
-Accuracy went *up* too: 0.9723 / 0.9837.
+[Website](https://alirvzv.github.io/taraz/) · [Repository](https://github.com/alirvzv/taraz) · [PyPI](https://pypi.org/project/taraz-ie/)
+
+## 🔥 Shole — شعله
+
+An ML framework for **Salam**, a Persian programming language — built from zero. Not a port. Not a copy.
+
+On real MNIST, against the standard-library baseline:
+
+| Workload | Speedup |
+|---|---|
+| MLP training | **3.17×** |
+| CNN training | **2.04×** |
+
+And **16.9 tok/s**.
+
+## 🤝 Contribute
+
+Taraz has five starter issues open ([#1–#5](https://github.com/alirvzv/taraz/issues)) — the first four are labelled `good first issue`. Pick one, run the tests, send a pull request.
+
+---
+
+More of the ecosystem: [alirvzv.github.io](https://alirvzv.github.io/)
