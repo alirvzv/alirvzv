@@ -14,7 +14,7 @@ A MATLAB alternative built for **Industrial Engineering** — free and open sour
 
 | | |
 |---|---|
-| Functions | **7,092** |
+| Functions | **7,138** |
 | Core test suite | **1,867 tests, green** |
 | License | MIT |
 
