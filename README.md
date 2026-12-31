@@ -14,8 +14,9 @@ A MATLAB alternative built for **Industrial Engineering** — free and open sour
 
 | | |
 |---|---|
-| Functions | **7,357** |
+| Functions | **7,439** |
 | Core test suite | **1,868 tests, green** |
+| External scripts | **144 / 144 passing** |
 | License | MIT |
 
 ```bash
@@ -39,7 +40,7 @@ And **16.9 tok/s**.
 
 ## 🤝 Contribute
 
-Taraz keeps 29 scoped issues open, 16 of them labelled [`good first issue`](https://github.com/alirvzv/taraz/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Pick one, run the tests, send a pull request.
+Taraz keeps 33 scoped issues open. Pick one, run the tests, send a pull request.
 
 ---
 
